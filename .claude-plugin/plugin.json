@@ -1,6 +1,6 @@
 {
     "name": "deliverykit",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Sell digital downloads and memberships with Stripe Checkout and automatic file delivery. Guided workflows for setting up a store, launching products, publishing to subscriber libraries, collecting leads, and reviewing sales.",
     "author": {
         "name": "DeliveryKit",
@@ -21,5 +21,11 @@
     "license": "MIT",
     "privacyPolicyUrl": "https://deliverykit.app/privacy",
     "termsOfServiceUrl": "https://deliverykit.app/terms",
-    "supportUrl": "https://deliverykit.app/support"
+    "supportUrl": "https://deliverykit.app/support",
+    "mcpServers": {
+        "deliverykit": {
+            "type": "http",
+            "url": "https://deliverykit.app/mcp"
+        }
+    }
 }

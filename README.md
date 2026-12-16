@@ -2,17 +2,9 @@
 
 DeliveryKit lets you sell digital downloads and memberships with Stripe Checkout and automatic file delivery. This plugin connects Claude to your DeliveryKit workspace and adds guided workflows, so you can set up a store, launch a product, publish to a subscriber library, collect leads, and review sales by describing what you want.
 
-## Install
+## Connect DeliveryKit
 
-```
-/plugin install deliverykit --marketplace Delivery-Kit/deliverykit-claude
-```
-
-Or from your shell: `claude plugin marketplace add Delivery-Kit/deliverykit-claude`, then `claude plugin install deliverykit@deliverykit`. On claude.ai, add it from Customize > Plugins.
-
-## Setup
-
-After installing, sign in to DeliveryKit when Claude asks you to connect. You need a DeliveryKit account; the setup skill can walk a new merchant through creating a workspace and connecting Stripe. Start in sandbox mode to try things safely.
+Sign in to DeliveryKit when Claude asks you to connect. If you're new to DeliveryKit, ask Claude to help you set up a workspace and connect Stripe. Choose a Stripe sandbox to try selling without taking real payments.
 
 ## Skills
 
@@ -24,9 +16,9 @@ After installing, sign in to DeliveryKit when Claude asks you to connect. You ne
 
 ## What it connects to
 
-The plugin runs no scripts, hooks, or local servers, and bundles no code or credentials. Its only network connection is the DeliveryKit MCP server at `https://deliverykit.app/mcp`, which you authorize by signing in to DeliveryKit with OAuth. You can revoke access at any time in DeliveryKit under Settings, AI connections.
+The plugin uses the DeliveryKit MCP server. You authorize it by signing in to DeliveryKit with OAuth, and you can revoke access at any time under Settings, AI connections.
 
-Through that connection Claude can read and change your own workspace: products, prices, files, delivery settings, library posts, branding, and your customers, orders, and sales. Customer names and emails are read only to answer your questions. When you add a file, DeliveryKit returns a short-lived upload URL and Claude sends the file there. Your sign-in token is never sent to that URL. Nothing is sent to any other service.
+Claude can manage products, prices, files, delivery settings, library posts, and branding in the workspace you authorize. It can also review customers, orders, and sales. Customer names and emails are read only to answer your questions. When you ask Claude to add a file, it sends that file to the temporary upload destination provided by DeliveryKit. That transfer does not use your DeliveryKit sign-in credentials.
 
 ## What it will not do
 
