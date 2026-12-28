@@ -1,6 +1,6 @@
 {
     "name": "deliverykit",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Sell digital downloads and memberships with Stripe Checkout and automatic file delivery. Guided workflows for setting up a store, launching products, publishing to subscriber libraries, collecting leads, and reviewing sales.",
     "author": {
         "name": "DeliveryKit",
